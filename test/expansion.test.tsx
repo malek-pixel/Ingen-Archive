@@ -277,7 +277,7 @@ describe("record imagery is drawn according to its division", () => {
       // Whole: the frame is the plate's own shape, so cover crops nothing.
       const plate = (locationImages as Record<string, { w: number; h: number }>)[id];
       const frame = img.parentElement as HTMLElement;
-      expect(Number(frame.style.aspectRatio), name).toBeCloseTo(plate.w / plate.h, 5);
+      expect(parseFloat(frame.style.aspectRatio), name).toBeCloseTo(plate.w / plate.h, 5);
     }
   });
 
